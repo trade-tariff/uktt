@@ -77,11 +77,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795120127,
-        "narHash": "sha256-qXWQvZlA0rsmYbYJct7fZer2LWcO55HVzNLPXH3i77M=",
+        "lastModified": 1798390879,
+        "narHash": "sha256-z01o3ilaWgmT88OjHoGug+Kaq2dgMQ0sOw2yE9vmyrE=",
         "owner": "bobvanderlinden",
         "repo": "nixpkgs-ruby",
-        "rev": "189ac8d78384c79bbf93fc311a09cc30e23c5937",
+        "rev": "da98a2e32c7ae801fae52a670fb202625df40c0f",
         "type": "github"
       },
       "original": {
