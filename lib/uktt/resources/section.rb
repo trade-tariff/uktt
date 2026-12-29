@@ -3,7 +3,7 @@ module Uktt
     RESOURCE_PATH = "sections".freeze
 
     def goods_nomenclatures(section_id)
-      fetch "goods_nomenclatures/section/#{section_id}.json"
+      fetch "goods_nomenclatures/section/#{escape_path_id(section_id)}.json"
     end
   end
 end
